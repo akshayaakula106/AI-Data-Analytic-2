@@ -1,0 +1,87 @@
+[
+    {
+        "student_id": 1,
+        "name": "Akash",
+        "marks": {
+            "python": 85,
+            "maths": 90,
+            "science": 88
+        },
+        "total": 263,
+        "percentage": 87.67,
+        "grade": "B",
+        "supplementary_data": {
+            "email": "Sincere@april.biz",
+            "city": "Gwenborough",
+            "company": "Romaguera-Crona"
+        }
+    },
+    {
+        "student_id": 2,
+        "name": "Rahul",
+        "marks": {
+            "python": 75,
+            "maths": 80,
+            "science": 72
+        },
+        "total": 227,
+        "percentage": 75.67,
+        "grade": "C",
+        "supplementary_data": {
+            "email": "Shanna@melissa.tv",
+            "city": "Wisokyburgh",
+            "company": "Deckow-Crist"
+        }
+    },
+    {
+        "student_id": 3,
+        "name": "Priya",
+        "marks": {
+            "python": 95,
+            "maths": 92,
+            "science": 96
+        },
+        "total": 283,
+        "percentage": 94.33,
+        "grade": "A",
+        "supplementary_data": {
+            "email": "Nathan@yesenia.net",
+            "city": "McKenziehaven",
+            "company": "Romaguera-Jacobson"
+        }
+    },
+    {
+        "student_id": 4,
+        "name": "Anjali",
+        "marks": {
+            "python": 65,
+            "maths": 70,
+            "science": 68
+        },
+        "total": 203,
+        "percentage": 67.67,
+        "grade": "D",
+        "supplementary_data": {
+            "email": "Julianne.OConner@kory.org",
+            "city": "South Elvis",
+            "company": "Robel-Corkery"
+        }
+    },
+    {
+        "student_id": 5,
+        "name": "Kiran",
+        "marks": {
+            "python": 55,
+            "maths": 60,
+            "science": 58
+        },
+        "total": 173,
+        "percentage": 57.67,
+        "grade": "F",
+        "supplementary_data": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "city": "Roscoeview",
+            "company": "Keebler LLC"
+        }
+    }
+]
